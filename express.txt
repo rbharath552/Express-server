@@ -1,0 +1,6 @@
+1. CORS is a mechanism that allows a web application running on one origin (domain) to request resources from a different origin (domain), based on permissions set by the server. CORS (Cross-Origin Resource Sharing) is a security feature used by web browsers. Normally, browsers follow the Same-Origin Policy, which blocks requests between different domains.
+ CORS relaxes this restriction by which origin is allowed, by get and post methods and which credentials can be included.
+
+2. A server is a computer system or software that provides services, data, or resources to other computers (called clients) over a network. Server which receives the request, process them and which send back the responses to the user.
+
+3. json() is a method used to convert a response into JavaScript Object Notation (JSON) format, making it easy to work with data in JavaScript. When you fetch data from a server, it often comes as raw text. json() parses that data into a usable JavaScript object.
